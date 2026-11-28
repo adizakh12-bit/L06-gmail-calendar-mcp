@@ -110,3 +110,21 @@ Add this to `claude_desktop_config.json`, then restart Claude Desktop:
 10. Delete the "Study group" event.
 11. Initialize a git repository in this folder. Before the first commit, show me git status and confirm that no token.json, client_secret*.json or .env file will be committed. Then commit with the message "L06 gmail-calendar MCP server".
 ```
+
+## Screenshots
+
+1. `/mcp` in Claude Code: the gmail-calendar server is connected with 6 tools.
+
+   ![MCP server connected](screenshots/1-mcp-connected.png)
+
+2. The request in plain English and the agent's answer (email addresses are blurred).
+
+   ![Request and answer](screenshots/2-request-and-answer.png)
+
+3. Result in Gmail: the "L06 test" draft is in Drafts and was not sent.
+
+   ![Gmail draft](screenshots/3-result-gmail-draft.png)
+
+4. Result in Google Calendar: the "MCP works" event, 4 hours after the request.
+
+   ![Calendar event](screenshots/4-result-calendar-event.png)
