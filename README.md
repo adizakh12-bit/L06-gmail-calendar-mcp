@@ -109,6 +109,7 @@ Add this to `claude_desktop_config.json`, then restart Claude Desktop:
 9. Great. Now send the "L06 test" draft.
 10. Delete the "Study group" event.
 11. Initialize a git repository in this folder. Before the first commit, show me git status and confirm that no token.json, client_secret*.json or .env file will be committed. Then commit with the message "L06 gmail-calendar MCP server".
+12. Act as my meeting coordinator for my marketing communication work. Find the latest meeting request from a client in my email. Check my calendar for that time. If I am free, create the event and prepare a reply draft confirming it. If I am busy, do not create an event; prepare a reply draft that suggests two free times. Never send anything. Show me what you did, step by step.
 ```
 
 ## Screenshots
@@ -128,3 +129,41 @@ Add this to `claude_desktop_config.json`, then restart Claude Desktop:
 4. Result in Google Calendar: the "MCP works" event, 4 hours after the request.
 
    ![Calendar event](screenshots/4-result-calendar-event.png)
+
+## Assignment 3: meeting coordinator for marketing communication
+
+My field is marketing communication. The automation: a client emails a meeting request about a campaign, and the agent coordinates it, using only this server's tools.
+
+**Scenario:** a test email from a client ("Dana, Marketing Manager"): *"Can we meet next Tuesday at 10:00 for 45 minutes to plan the social media launch of our winter campaign?"*
+
+**Prompt:** prompt 12 in the list above.
+
+**What the agent did:**
+
+1. Searched my email and found the latest client meeting request.
+2. Worked out the date: next Tuesday, 1 Dec 2026, 10:00-10:45 (Asia/Jerusalem).
+3. Checked my calendar and found that time free.
+4. Created the event "Winter campaign - social media launch planning (Dana)" (`create_event`).
+5. Prepared a reply draft confirming the meeting (`create_draft`). Nothing was sent: I check the draft and send it myself.
+
+**Tool left out:** sending email (and deleting). The agent only prepares drafts, so a hidden instruction in a client email cannot make it send anything.
+
+**Screenshots:**
+
+5. The agent's step-by-step report (email addresses and the event link are blurred).
+
+   ![Coordinator steps](screenshots/5-coordinator-steps.png)
+
+6. Result in Google Calendar: the meeting on Tuesday, 1 Dec, 10:00-10:45.
+
+   ![Coordinator calendar event](screenshots/6-coordinator-calendar-event.png)
+
+7. Result in Gmail: the reply draft to the client, not sent.
+
+   ![Coordinator reply draft](screenshots/7-coordinator-reply-draft.png)
+
+## AI Use Declaration
+
+- The code and this README were written by Claude Code (Anthropic) from my prompts (listed above).
+- I used Claude (chat) to guide me step by step, to help write reflection.md, and to prepare the screenshots.
+- I ran and checked every step myself and approved every action of the agent.
