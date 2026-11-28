@@ -150,15 +150,19 @@ My field is marketing communication. The automation: a client emails a meeting r
 
 **Screenshots:**
 
-5. The agent's step-by-step report (email addresses and the event link are blurred).
+- The request in Claude Code: the coordinator prompt, and the agent choosing the server's `search_emails` tool.
+
+   ![Coordinator request](screenshots/5a-coordinator-request.png)
+
+- The agent's step-by-step report (email addresses and the event link are blurred).
 
    ![Coordinator steps](screenshots/5-coordinator-steps.png)
 
-6. Result in Google Calendar: the meeting on Tuesday, 1 Dec, 10:00-10:45.
+- Result in Google Calendar: the meeting on Tuesday, 1 Dec, 10:00-10:45.
 
    ![Coordinator calendar event](screenshots/6-coordinator-calendar-event.png)
 
-7. Result in Gmail: the reply draft to the client, not sent.
+- Result in Gmail: the reply draft to the client, not sent.
 
    ![Coordinator reply draft](screenshots/7-coordinator-reply-draft.png)
 
