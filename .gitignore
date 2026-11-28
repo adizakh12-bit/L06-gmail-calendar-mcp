@@ -1,0 +1,13 @@
+# Google secrets - never commit (they live in GOOGLE_PRIVATE_DIR anyway)
+token.json
+client_secret*.json
+credentials.json
+.env
+
+# Python / uv
+__pycache__/
+*.pyc
+.venv/
+
+# Claude Code local settings
+.claude/settings.local.json
